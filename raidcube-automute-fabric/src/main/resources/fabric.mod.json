@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "raidcube_automute",
+  "version": "${version}",
+  "name": "RaidCube AutoMute",
+  "description": "Configurable chat rule detector for moderators. Automatically submits configured mute commands.",
+  "authors": ["Local user"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["ru.raidcube.automute.AutoMuteClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
